@@ -388,3 +388,121 @@ a:focus-visible {
   text-transform: uppercase;
   color: var(--ink);
 }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.footer-links a {
+  color: var(--label);
+  text-decoration: none;
+}
+.footer-links a:hover {
+  color: var(--survey);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.legal-page {
+  padding: clamp(48px, 7vw, 104px) 0 clamp(64px, 8vw, 120px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 5vw, 64px);
+}
+.legal-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 760px;
+}
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  font-family: 'Cutive Mono', 'Courier New', monospace;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--label);
+  text-decoration: none;
+}
+.legal-back:hover {
+  color: var(--survey);
+}
+.legal-title {
+  margin: 0;
+  font-weight: 300;
+  font-size: clamp(38px, 6vw, 72px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+.legal-meta {
+  margin: 0;
+  font-family: 'Cutive Mono', 'Courier New', monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--label);
+}
+.legal-intro {
+  margin: 0;
+  max-width: 65ch;
+  font-size: clamp(19px, 1.8vw, 23px);
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+.legal-sections {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(36px, 4.5vw, 56px);
+}
+.legal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 760px;
+}
+.legal-section p,
+.legal-list {
+  margin: 0;
+  max-width: 68ch;
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+.legal-list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.legal-list strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+.legal-callout {
+  margin: 4px 0 0;
+  padding: 20px 24px;
+  border-left: 2px solid var(--survey);
+  background: var(--raised);
+  color: var(--ink);
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.65;
+  max-width: 68ch;
+}
+.legal-callout p {
+  margin: 0;
+  color: var(--ink);
+}
+.legal-link {
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 4px;
+}
+.legal-link:hover {
+  text-decoration-color: var(--survey);
+}
+
